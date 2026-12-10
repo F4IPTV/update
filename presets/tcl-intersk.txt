@@ -1,0 +1,26 @@
+# id: tcl-intersk
+# name: Удаление "мусора" для TLC
+# author: intersk
+# forum: https://4pda.to/forum/index.php?showtopic=1118973&view=findpost&p=146264686
+# comment:
+
+com.tcl.dashboard
+com.tcl.smartalexa
+com.tcl.magiconnectfree
+com.tcl.messagebox
+com.google.play.games
+com.tcl.waterfall.overseas
+com.tcl.tv.tclhome_passive
+com.tcl.t_solo
+com.tcl.exhibit
+com.google.android.feedback
+com.amazon.amazonvideo.livingroom
+com.netflix.ninja
+com.tcl.ocean.instructions
+com.tcl.channelplus
+com.google.android.youtube.tv
+com.google.android.youtube.tvmusic
+com.android.printspooler
+com.tcl.usercenter
+com.android.HealthConnectController
+com.android.providers.userdictionary
