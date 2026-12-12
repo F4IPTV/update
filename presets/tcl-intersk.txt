@@ -1,10 +1,10 @@
 # id: tcl-intersk
 # name: Удаление "мусора" для TLC
 # author: intersk
-# forum: https://4pda.to/forum/index.php?showtopic=1118973&view=findpost&p=146264686
+# forum: https://4pda.to/forum/index.php?showtopic=1118973&view=findpost&p=146368470
 # comment: Пресет для выборочной очистки телевизоров TCL от ненужных приложений.
 # comment: В список включены сервисы TCL, YouTube, Netflix и Prime Video. Снимите выделение с приложений, которые хотите оставить.
-# comment: Загрузка пресета только выделяет приложения. Удаление выполняется отдельно после проверки списка.
+# comment: Загрузка пресета только выделяет приложения. Удаление или отключение выполняется отдельно после проверки списка по кнопке "Действия"
 
 com.tcl.dashboard
 com.tcl.smartalexa
